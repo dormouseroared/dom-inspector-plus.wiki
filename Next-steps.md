@@ -9,4 +9,4 @@ And of course, I’ll be right here whenever you want to push the project furthe
 
 
 Whenever you’re ready, just say:
-“Let’s keep going on Inspector Plus” — and we’ll pick up right where you left off.
+```“Let’s keep going on Inspector Plus” — and we’ll pick up right where you left off.```
